@@ -8,6 +8,7 @@ import { OFFICES, RACKING_SITE, SITE_CONTACT } from "@/lib/siteContact";
 const NAV_LINKS: { href: string; label: string; external?: boolean }[] = [
   { href: "/", label: "Home" },
   { href: "/modular-racking", label: "Modular Racking" },
+  { href: RACKING_SITE.url, label: "Installers", external: true },
   { href: "/services", label: "Services" },
   { href: "https://snow.vision9.biz", label: "Snow Removal", external: true },
   { href: "/net-metering", label: "Net Metering" },
@@ -40,7 +41,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
           </Link>
 
           {/* Desktop Nav */}
-          <nav className="hidden md:flex items-center gap-2 lg:gap-7">
+          <nav className="hidden lg:flex items-center gap-7">
             {NAV_LINKS.map((link) => {
               const isActive = !link.external && location === link.href;
               const className = `group relative text-sm font-semibold tracking-wide transition-colors duration-200 hover:text-primary ${
@@ -72,7 +73,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
           <Button
             variant="ghost"
             size="icon"
-            className="md:hidden"
+            className="lg:hidden"
             onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
           >
             {mobileMenuOpen ? <X className="h-6 w-6" /> : <Menu className="h-6 w-6" />}
@@ -81,7 +82,7 @@ export function Shell({ children }: { children: React.ReactNode }) {
 
         {/* Mobile Nav */}
         {mobileMenuOpen && (
-          <nav className="md:hidden border-t border-border bg-background p-4 flex flex-col gap-4">
+          <nav className="lg:hidden border-t border-border bg-background p-4 flex flex-col gap-4">
             {NAV_LINKS.map((link) => {
               const className = `text-sm font-semibold py-2 transition-colors hover:text-primary ${
                 location === link.href ? "text-primary" : "text-foreground"

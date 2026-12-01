@@ -1,3 +1,4 @@
+import { useEffect } from "react";
 import { Switch, Route, Router as WouterRouter, useLocation } from "wouter";
 import { QueryClient, QueryClientProvider } from "@tanstack/react-query";
 import { HelmetProvider, Helmet } from "react-helmet-async";
@@ -5,7 +6,7 @@ import { Toaster } from "@/components/ui/toaster";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import NotFound from "@/pages/not-found";
 import { PageTransition, SmoothScroll } from "@/components/motion";
-import { OFFICES, SITE_CONTACT, SITE_ORIGIN } from "@/lib/siteContact";
+import { OFFICES, RACKING_SITE, SITE_CONTACT, SITE_ORIGIN } from "@/lib/siteContact";
 
 // Layouts
 import { Shell } from "@/components/layout/Shell";
@@ -47,6 +48,21 @@ const queryClient = new QueryClient({
     },
   },
 });
+
+// Short address for installers and wholesalers: forwards to the guide on racking.vision9.biz.
+// The published site answers /installers with public/installers.html; this covers in-app visits.
+function InstallersRedirect() {
+  useEffect(() => {
+    window.location.replace(RACKING_SITE.url);
+  }, []);
+  return (
+    <div className="container mx-auto px-4 py-24 text-center">
+      <a href={RACKING_SITE.url} className="text-primary underline">
+        Continue to the V9S installer guide
+      </a>
+    </div>
+  );
+}
 
 function Router() {
   const [location] = useLocation();
@@ -105,6 +121,7 @@ function Router() {
           <Route path="/contact" component={Contact} />
           <Route path="/galleries" component={Galleries} />
           <Route path="/galleries/:slug" component={GalleryView} />
+          <Route path="/installers" component={InstallersRedirect} />
           <Route path="/launch" component={Launch} />
           <Route path="/privacy" component={PrivacyPolicy} />
           <Route path="/terms" component={TermsOfService} />
