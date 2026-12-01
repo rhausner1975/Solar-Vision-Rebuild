@@ -8,6 +8,7 @@ import { OFFICES, RACKING_SITE, SITE_CONTACT } from "@/lib/siteContact";
 const NAV_LINKS: { href: string; label: string; external?: boolean }[] = [
   { href: "/", label: "Home" },
   { href: "/modular-racking", label: "Modular Racking" },
+  { href: RACKING_SITE.url, label: "Installers", external: true },
   { href: "/services", label: "Services" },
   { href: "https://snow.vision9.biz", label: "Snow Removal", external: true },
   { href: "/net-metering", label: "Net Metering" },
