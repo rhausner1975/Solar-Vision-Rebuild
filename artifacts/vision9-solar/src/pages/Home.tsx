@@ -7,6 +7,7 @@ import { RACKING_SITE } from "@/lib/siteContact";
 import { useListPublicGalleries } from "@workspace/api-client-react";
 import { Button } from "@/components/ui/button";
 import { Reveal, StaggerChildren, StaggerItem, Counter } from "@/components/motion";
+import { ScopeLine } from "@/components/WhoDoesWhat";
 import builderImg from "@/assets/source/builder-feature.webp";
 import commercialScaleImg from "@/assets/source/commercial-ground-mount-build.jpg";
 import modularRackingV3Img from "@/assets/source/modular-racking-v3-field-install.jpg";
@@ -368,6 +369,7 @@ export default function Home() {
             <p className="text-secondary text-base md:text-lg mt-3 leading-relaxed">
               The same field experience behind our racking powers full solar installs for homes, businesses, and remote builds across Ontario.
             </p>
+            <ScopeLine className="mt-5 text-sm md:text-base" />
           </Reveal>
 
           <div className="grid md:grid-cols-2 gap-8 lg:gap-12 items-center">

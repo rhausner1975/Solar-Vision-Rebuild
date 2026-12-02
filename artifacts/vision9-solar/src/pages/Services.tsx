@@ -2,6 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { CheckCircle2, Server, Network, ShieldCheck, DatabaseBackup } from "lucide-react";
 import img1 from "@/assets/source/inverter-wiring.jpg";
 import { Reveal, StaggerChildren, StaggerItem } from "@/components/motion";
+import { WhoDoesWhat } from "@/components/WhoDoesWhat";
 
 export default function Services() {
   return (
@@ -67,9 +68,15 @@ export default function Services() {
             </Reveal>
 
             <Reveal className="mt-8" delay={0.15}>
-               <img src={img1} alt="Dual SMA inverters wired and commissioned by Vision9 Solar technicians" className="w-full h-72 rounded shadow-lg object-cover" loading="lazy" />
+               <img src={img1} alt="Dual SMA inverters at a Vision9 Solar site" className="w-full h-72 rounded shadow-lg object-cover" loading="lazy" />
             </Reveal>
           </div>
+        </div>
+      </section>
+
+      <section className="pb-24 md:pb-28">
+        <div className="container mx-auto px-4">
+          <WhoDoesWhat heading="How we work on solar projects" />
         </div>
       </section>
     </>
