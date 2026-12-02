@@ -154,7 +154,7 @@ const INSTALLER_BULLETS = [
   "Faster installs = lower labour cost, more jobs per season",
   "Fewer callbacks — it's designed to not have the common failure points",
   "Premium positioning = margin protection (stop competing on price)",
-  "Complete system approach — racking, electrical, batteries as a package",
+  "Complete system approach — racking, inverters, batteries as a package",
   "Become a certified Vision9 partner — territory and training support",
 ];
 

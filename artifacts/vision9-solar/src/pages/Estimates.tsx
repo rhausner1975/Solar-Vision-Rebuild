@@ -20,6 +20,7 @@ import {
 import { useToast } from "@/hooks/use-toast";
 import { TurnstileWidget, TURNSTILE_CONFIGURED } from "@/components/forms/TurnstileWidget";
 import { Reveal } from "@/components/motion";
+import { WhoDoesWhat } from "@/components/WhoDoesWhat";
 import {
   Select,
   SelectContent,
@@ -126,7 +127,13 @@ export default function Estimates() {
         </div>
       </section>
 
-      <section className="py-20 md:py-24">
+      <section className="pt-16 md:pt-20">
+        <div className="container mx-auto px-4 max-w-5xl">
+          <WhoDoesWhat heading="What our estimate covers" />
+        </div>
+      </section>
+
+      <section className="py-16 md:py-20">
         <div className="container mx-auto px-4 max-w-3xl">
           <Reveal>
           {createEstimate.isSuccess ? (

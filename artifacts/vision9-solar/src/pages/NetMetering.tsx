@@ -2,6 +2,7 @@ import { Helmet } from "react-helmet-async";
 import { CheckCircle2 } from "lucide-react";
 import img1 from "@/assets/source/Asset-4-1024x556.png";
 import { Reveal, StaggerChildren, StaggerItem } from "@/components/motion";
+import { ScopeLine } from "@/components/WhoDoesWhat";
 
 export default function NetMetering() {
   return (
@@ -35,6 +36,10 @@ export default function NetMetering() {
             </p>
             <p className="text-secondary text-lg leading-relaxed">
               They can take advantage of new solutions to provide reliable and stable power, load shedding, zero usage, and backup power during power outages.
+            </p>
+            <ScopeLine />
+            <p className="text-secondary text-lg leading-relaxed">
+              Every net-metering system also needs a connection agreement with your local utility and an ESA inspection before it is switched on.
             </p>
             <div className="pt-4">
               <h3 className="text-xl font-bold text-foreground mb-4">Key Benefits</h3>
