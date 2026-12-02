@@ -31,7 +31,7 @@ const COLUMNS = [
     icon: ClipboardList,
     title: "You look after",
     items: [
-      "Hiring and paying the electrician, ours or yours",
+      "Hiring and paying the electrician, one we recommend or your own",
       "Permits and fees",
       "Site preparation and trenching",
     ],
